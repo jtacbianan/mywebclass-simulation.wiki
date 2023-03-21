@@ -20,3 +20,21 @@ Negative tests for SEO Implementation:
 
 Tools for testing SEO:
 - Lighthouse (1. Tools developed by Google to help analyze the quality of web pages and 2. It will generate a report of the website's performance and suggest improvements)  
+
+GDPR Research:
+- Obtain explicit consent from users before collecting their personal data 
+- Providing transparency will deliver clear and concise information about how user personal data will be processed
+- Implement security measures to protect user personal data from thefts or loss. Encrypting data and limited access to personal data will help protect the user 
+- Honor data subject rights will deliver user the ability to access and erase their personal data
+- Notify users of data breaches by reporting any to relevant aurorthies and notifying the affected user in a timely manner 
+- Assign a Data Protection Officer who will be responsible for ensuring GDPR compliance 
+- Google Analytics allows website owners to adjust their tracking based on user consent. If the user accepts the consent then the data will be sent but if they deny then they will have limited access to the website. 
+
+Technical implementation for GDPR:
+- Data mapping and inventory 
+- Privacy by design and default 
+- User rights 
+- Consent Management 
+- Data breaches 
+- Data protection 
+- Records of processing 
